@@ -16,3 +16,12 @@ keystore.properties
 *.apk
 *.jks
 *.keystore
+*.jks
+*.keystore
+*.apk
+local.properties
+.gradle/
+build/
+app/build/
+dist/
+admin-panel/config/db.php
